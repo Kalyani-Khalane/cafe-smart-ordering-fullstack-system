@@ -69,8 +69,7 @@ Make sure you have Node.js (v18 or higher) and npm installed on your machine.
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Kalyani-Khalane/cafe-smart-ordering-fullstack-system
-
+git clone https://github.com/Kalyani-Khalane/cafe-smart-ordering-fullstack-system.git
 ```
 
 ### 2. Install Dependencies
