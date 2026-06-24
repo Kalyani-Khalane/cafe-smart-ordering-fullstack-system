@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* Enable ultra-high contrast subpixel rendering and text smoothing */
+html, body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+/* Let the browser render images with high performance and sharpness */
+img {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: auto;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.main-bg-overlay {
+  background-image: 
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.93) 0%, rgba(0, 0, 0, 0.96) 50%, rgba(0, 0, 0, 0.98) 100%),
+    url('https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=2560&q=95');
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: #000000;
+}
+
+@media (min-width: 1024px) {
+  .main-bg-overlay {
+    background-image: 
+      linear-gradient(to bottom, rgba(0, 0, 0, 0.94) 0%, rgba(0, 0, 0, 0.97) 80%, rgba(0, 0, 0, 0.99) 100%),
+      url('https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1920&q=90'),
+      url('https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1920&q=90');
+    background-position: center, left -8% top 15%, right -10% bottom 15%;
+    background-size: cover, 440px auto, 440px auto;
+    background-repeat: no-repeat, no-repeat, no-repeat;
+    background-attachment: fixed, fixed, fixed;
+  }
+}

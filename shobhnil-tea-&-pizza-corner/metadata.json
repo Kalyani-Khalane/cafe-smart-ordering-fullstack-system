@@ -1,0 +1,6 @@
+{
+  "name": "Shobhnil Tea & Pizza Corner",
+  "description": "Shirpur's favorite Gen-Z tea and pizza spot, featuring custom ordering, WhatsApp deep-linking, RAG-powered chatbot, and owner insights dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
